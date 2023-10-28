@@ -24,9 +24,9 @@ After deciding on the basis of our game, we chose to include extra effects that 
 * We struggled to upload our image as a png, without the background. We tried different methods of coding to get rid of the background, but nothing worked. When we returned to our original code, it started working exactly like we wanted- we still don't know how we made it work. 
 
 
-* After creating middle border on the screen, the left player still crossed over a little. The code only looks at the image from its (0,0)- the furthest left point. Therefore, images width was able to cross over. We then had to consider the images width into our equation, so
-yellow.x + VEL + yellow.width < BORDER.x
-This meant that our new code states objects width wont cross either. 
+* After creating middle border on the screen, the right player was able to cross over to the other side of the screen. This is because we forgot to change the boundaries for this image since it's different to the left image. 
+
+
 
 * our bullet sound goes off every time we move the mouse on the screen 
 
@@ -37,3 +37,4 @@ This meant that our new code states objects width wont cross either.
 * After creating our first code, I learnt that its harder for the computer to retrieve the files which are in folders that are in other folders. I came across multiple instances where my programme got confused and couldnt retrieve the files. In our new game, we ensured that we downloaded everything in a simpler place within our gdrive so the computer could easily get the files 
 * We realised that saving files with spaces in them also affected how it read the file location, therefore we took out spaces/ addes _ in between words instead. 
 * Improving the layout of the code, all fixed variables are included in one area, like the top of the screen. 
+* After creating the borders on either side of the screen for our soldiers, we realised that he didnt go to the edge of the screen. Next time we could slightly change the code so that it considers the blank area of the soldiers image.
