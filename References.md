@@ -4,8 +4,7 @@ Inspiration:
 Tech With Tim (2021) Pygame in 90 Minutes - For Beginners. Available at: https://www.youtube.com/watch?v=jO6qQDNa2UY (Accessed: 24/10/2023)
 
 Assets:
-
-IMGBIN.com (no date) Soldier Cartoon Military Army Men PNG - Free download. Available at: https://imgbin.com/png/aWPHHBuQ/soldier-cartoon-military-army-men-png (Accessed: 24/10/2023)
+pngwing.com (no date) Soldier Cartoon Firearm Machine gun. Available at: https://www.pngwing.com/en/free-png-bdans (Accessed: 25/10/2023
 
 Creazilla (no date) Shield star icon. Free download transparent .PNG - Available at: https://creazilla.com/nodes/3245038-shield-star-icon (Accessed: 24/10/2023)
 
