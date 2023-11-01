@@ -4,13 +4,9 @@ The inspiration for our game came from Pygame in 90 Minutes - For Beginners by T
 
 **Design considerations**
 
-* Watched tech with Tim video to understand code 
-* Before deciding on our game, we wanted to find inspiration for what we'd create. We came across a 90 minute tutorial on youtube, posted by Tech with Tim, which helped us understand the necessary code to create our game.
-* decided on game theme, characters and sounds 
-* thought how we can improve the game/ make it our own
-       - add extra effects e.g. power ups that give you extra life, walls built on screen to help defend player
-After deciding on the basis of our game, we chose to include extra effects that made the game more personal to our needs. We did this by adding power ups- which gave characters extra lives and by adding blocks around the map, which would crumble when hit. 
-
+* Watched Tech with Tim video to understand code 
+* Before deciding on our game, we wanted to find inspiration for what we'd create. We came across a 90 minute tutorial on Youtube, posted by Tech with Tim, which helped us understand the necessary code to create our game.
+* Decided on game theme, characters and sounds
 
 
 **Development of the game**
