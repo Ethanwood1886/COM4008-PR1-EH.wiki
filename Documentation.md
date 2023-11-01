@@ -12,11 +12,9 @@ The inspiration for our game came from Pygame in 90 Minutes - For Beginners by T
        - add extra effects e.g. power ups that give you extra life, walls built on screen to help defend player
 After deciding on the basis of our game, we chose to include extra effects that made the game more personal to our needs. We did this by adding power ups- which gave characters extra lives and by adding blocks around the map, which would crumble when hit. 
 
-* WRITE ABOUT CLASSES
 
 
 **Development of the game**
- (Did you encounter any issues and how were the overcome?) 
 
 * We struggled to upload our image as a png, without the background. We tried different methods of coding to get rid of the background, but nothing worked. When we returned to our original code, it started working exactly like we wanted- we still don't know how we made it work. 
 * After creating middle border on the screen, the right player was able to cross over to the other side of the screen. This is because we forgot to change the boundaries for this image since it's different to the left image. 
@@ -25,7 +23,6 @@ After deciding on the basis of our game, we chose to include extra effects that 
 
 
 **Evaluation and reflection**
- (What lessons did you learn? What would you improve next time?)
 
 * After creating our first code, I learnt that its harder for the computer to retrieve the files which are in folders that are in other folders. I came across multiple instances where my programme got confused and couldnt retrieve the files. In our new game, we ensured that we downloaded everything in a simpler place within our gdrive so the computer could easily get the files 
 * We realised that saving files with spaces in them also affected how it read the file location, therefore we took out spaces/ addes _ in between words instead. 
