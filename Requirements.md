@@ -1,6 +1,5 @@
 This page outlines this requirements for the game, the fundamental things.
 
-- Player vs Player
 - Players should be able move with either WASD or the arrow keys.
 - Players should be able shoot with CTRL or SPACE.
 - Players should not be able to leave the screen.
