@@ -3,7 +3,6 @@ The inspiration for our game came from Pygame in 90 Minutes - For Beginners by T
 
 
 **Design considerations**
- (What preparation was made before coding? Which classes were identified any why? Provide an overview of the classes in your project and what the key attributes and behaviours are.)
 
 * Watched tech with Tim video to understand code 
 * Before deciding on our game, we wanted to find inspiration for what we'd create. We came across a 90 minute tutorial on youtube, posted by Tech with Tim, which helped us understand the necessary code to create our game.
