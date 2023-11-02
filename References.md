@@ -17,6 +17,9 @@ Shotgun Sound -
 
 fesliyanstudios (no date) Free 12 Gauge Shotgun Sound Effects. Available at: https://www.fesliyanstudios.com/royalty-free-sound-effects-download/12-gauge-shotgun-289 (Accessed: 24/10/2023)
 
+Hit Sound - 
+
+fesliyanstudios (no date) Small Grenade Explosion Sound Effect. Available at: https://www.fesliyanstudios.com/royalty-free-sound-effects-download/grenade-explosion-120 (Accessed: 27/10/2023)
 
 
 
